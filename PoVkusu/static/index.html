@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ПоВкусу — подбор рецептов</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="ui.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <button class="brand" onclick="home()">
+          <svg viewBox="0 0 48 48" width="46">
+            <rect width="48" height="48" rx="16" fill="#ff683b" />
+            <g
+              stroke="white"
+              fill="none"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M14 32v-6a7.1 7.1 0 1 1 2-14 9.5 9.5 0 0 1 16 0 7.1 7.1 0 1 1 2 14v6zM15 37h18M21 25v6m6-6v6"
+              />
+            </g></svg
+          >ПоВкусу
+        </button>
+        <nav>
+          <button id="mainNav" class="active" onclick="navigate(false)">
+            <i data-i="book"></i>Рецепты</button
+          ><button id="favNav" onclick="navigate(true)">
+            <i data-i="heart"></i>Избранное <b id="nf"></b>
+          </button>
+        </nav>
+        <button aria-label="Список покупок" class="bag" onclick="shopping()">
+          <i data-i="bag"></i><span>Список покупок</span><b id="nc">0</b>
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div class="ring"></div>
+        <div class="cut">
+          <button
+            class="plate"
+            aria-label="Салат с нутом и фетой"
+            onclick="detail(49)"
+          ></button>
+        </div>
+        <svg
+          class="art"
+          viewBox="0 0 1150 300"
+          preserveAspectRatio="none"
+          fill="none"
+          stroke="#f6db86"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M590 55l-5 -16m14 18 10 -22m0 29 16 -9M1115 197q0 17 -13 21 15 1 16 17 2-16 15-19-17-1-18-19zM649 41q-2 12 -10 14 9 0 12 13 0-12 9-15-9 0-11-12z"
+          />
+          <path d="M606 256q62 7 79-32m-19 6 21-10-1 19" stroke="#fffae7" />
+        </svg>
+        <button class="note" onclick="detail(49)">Идея дня</button>
+        <div class="copy">
+          <h1>Что приготовим <em>сегодня?</em></h1>
+          <p>Выберите продукты, а мы подберём рецепты</p>
+          <div class="finder">
+            <i data-i="search"></i
+            ><input
+              id="query"
+              placeholder="Например, курица или рис"
+              autocomplete="off"
+              aria-label="Поиск продуктов"
+            /><button id="all" onclick="picker()" aria-label="Все продукты">
+              <i data-i="plus"></i> Продукты
+            </button>
+            <div id="suggest" hidden></div>
+          </div>
+          <div class="quick" id="quick"></div>
+        </div>
+      </section>
+      <section id="chosen" hidden></section>
+      <div class="titles">
+        <h2>
+          <span id="heading">Все рецепты</span> <small id="count"></small>
+        </h2>
+        <div class="actions">
+          <label class="sort"
+            ><i data-i="sort"></i
+            ><select aria-label="Сортировка" id="order">
+              <option value="match">По рекомендации</option>
+              <option value="time">Сначала быстрые</option>
+              <option value="few">Меньше покупок</option></select
+            ><i data-i="down"></i
+          ></label>
+          <button class="filter" onclick="filters()">
+            <i data-i="filter"></i> Фильтры <b id="nFilters"></b>
+          </button>
+        </div>
+      </div>
+      <div id="tabs"></div>
+      <section id="grid" aria-live="polite"></section>
+      <footer>
+        ПоВкусу · 48 рецептов
+        <button onclick="about()">Как работает подбор?</button>
+      </footer>
+    </main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
