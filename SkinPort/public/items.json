@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "weapon": "AK-47",
+    "name": "Asiimov",
+    "category": "Винтовки",
+    "wear": "FT",
+    "price": "0.032",
+    "color": "#ff6542"
+  },
+  {
+    "id": 2,
+    "weapon": "Karambit",
+    "name": "Doppler Sapphire",
+    "category": "Ножи",
+    "wear": "FN",
+    "price": "1.245",
+    "color": "#ae69fa"
+  },
+  {
+    "id": 3,
+    "weapon": "AWP",
+    "name": "Neo-Noir",
+    "category": "Винтовки",
+    "wear": "MW",
+    "price": "0.026",
+    "color": "#fb55c0"
+  },
+  {
+    "id": 4,
+    "weapon": "Sport Gloves",
+    "name": "Vice",
+    "category": "Перчатки",
+    "wear": "FT",
+    "price": "0.475",
+    "color": "#ef4695"
+  },
+  {
+    "id": 5,
+    "weapon": "Desert Eagle",
+    "name": "Ocean Drive",
+    "category": "Пистолеты",
+    "wear": "MW",
+    "price": "0.041",
+    "color": "#ff9e1a"
+  },
+  {
+    "id": 6,
+    "weapon": "Butterfly Knife",
+    "name": "Gamma Doppler Emerald",
+    "category": "Ножи",
+    "wear": "FN",
+    "price": "2.460",
+    "color": "#39e69d"
+  },
+  {
+    "id": 7,
+    "weapon": "M4A1-S",
+    "name": "Printstream",
+    "category": "Винтовки",
+    "wear": "FT",
+    "price": "0.085",
+    "color": "#c4a4ff"
+  },
+  {
+    "id": 8,
+    "weapon": "Glock-18",
+    "name": "Gamma Doppler Phase 2",
+    "category": "Пистолеты",
+    "wear": "FN",
+    "price": "0.048",
+    "color": "#30d5bf"
+  },
+  {
+    "id": 9,
+    "weapon": "AK-47",
+    "name": "Vulcan",
+    "category": "Винтовки",
+    "wear": "MW",
+    "price": "0.235",
+    "color": "#39bdff"
+  },
+  {
+    "id": 10,
+    "weapon": "Specialist Gloves",
+    "name": "Crimson Kimono",
+    "category": "Перчатки",
+    "wear": "FT",
+    "price": "0.820",
+    "color": "#ff414d"
+  },
+  {
+    "id": 11,
+    "weapon": "M9 Bayonet",
+    "name": "Doppler Ruby",
+    "category": "Ножи",
+    "wear": "FN",
+    "price": "1.790",
+    "color": "#ff3052"
+  },
+  {
+    "id": 12,
+    "weapon": "USP-S",
+    "name": "Kill Confirmed",
+    "category": "Пистолеты",
+    "wear": "FT",
+    "price": "0.036",
+    "color": "#ee4840"
+  },
+  {
+    "id": 13,
+    "weapon": "AWP",
+    "name": "Dragon Lore",
+    "category": "Винтовки",
+    "wear": "FT",
+    "price": "2.850",
+    "color": "#ffbd48"
+  },
+  {
+    "id": 14,
+    "weapon": "Driver Gloves",
+    "name": "Imperial Plaid",
+    "category": "Перчатки",
+    "wear": "MW",
+    "price": "0.285",
+    "color": "#b063e8"
+  },
+  {
+    "id": 15,
+    "weapon": "Talon Knife",
+    "name": "Marble Fade",
+    "category": "Ножи",
+    "wear": "FN",
+    "price": "0.368",
+    "color": "#499fff"
+  },
+  {
+    "id": 16,
+    "weapon": "M4A4",
+    "name": "Temukau",
+    "category": "Винтовки",
+    "wear": "MW",
+    "price": "0.025",
+    "color": "#58d7ff"
+  },
+  {
+    "id": 17,
+    "weapon": "Desert Eagle",
+    "name": "Blaze",
+    "category": "Пистолеты",
+    "wear": "FN",
+    "price": "0.310",
+    "color": "#ff933e"
+  },
+  {
+    "id": 18,
+    "weapon": "AK-47",
+    "name": "Neon Rider",
+    "category": "Винтовки",
+    "wear": "FT",
+    "price": "0.029",
+    "color": "#ff59bf"
+  }
+]

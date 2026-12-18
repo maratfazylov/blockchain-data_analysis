@@ -1,7 +1,0 @@
-node_modules/
-artifacts/
-cache/
-.env
-frontend/deployment.json
-frontend/ethers.min.js
-frontend/ethers-LICENSE.txt

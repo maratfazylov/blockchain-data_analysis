@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <link rel="icon" href="data:," /><title>EMBER — Маркет скинов CS2</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#market"
+        ><svg width="37" height="41" viewBox="0 0 42 46">
+          <path
+            fill="#ff762d"
+            d="M22 0 3 26l12-4L7 36l13 9 19-25-13 4L35 9 22 17Z"
+          />
+          <path fill="#ffb057" d="m22 0-1 18L3 26z" /></svg
+        >EMBER</a
+      >
+      <nav>
+        <a href="#market" data-icon="store">Маркет</a
+        ><a href="#inventory" data-icon="backpack">Инвентарь</a
+        ><a href="#history" data-icon="history">История</a>
+      </nav>
+      <div class="right">
+        <span class="network"><i></i>Hardhat</span
+        ><button id="account"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="hero"></section>
+    <div class="title">
+      <h1></h1>
+      <span id="count"></span
+      ><button class="plain" id="help" data-icon="circle-help">
+        Как это работает?
+      </button>
+    </div>
+    <section id="tools">
+      <div id="cats"></div>
+      <div class="filters">
+        <label data-icon="search"
+          ><input
+            type="search"
+            placeholder="Поиск скинов"
+            aria-label="Поиск скинов"
+        /></label>
+        <button
+          id="likes"
+          data-icon="heart"
+          aria-label="Избранное"
+          title="Избранное"
+        ></button>
+        <label data-icon="arrow-down-wide-narrow"
+          ><select aria-label="Сортировка">
+            <option value="0">По умолчанию</option>
+            <option value="1">Сначала дешевле</option>
+            <option value="-1">Сначала дороже</option>
+          </select></label
+        >
+      </div>
+    </section>
+    <section id="grid">Загрузка контрактов…</section>
+    <footer>
+      EMBER · CS2
+      <span>Учебная сеть · Тестовые ETH · Без передачи в Steam</span>
+    </footer>
+  </main>
+  <dialog></dialog>
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+</html>
