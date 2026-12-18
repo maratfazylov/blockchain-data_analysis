@@ -1,0 +1,76 @@
+Число объявлений 98 
+Обучение / тест: 78 20 
+      year         price_k            km_k      
+ Min.   :2012   Min.   : 400.0   Min.   : 10.0  
+ 1st Qu.:2012   1st Qu.: 688.8   1st Qu.:140.6  
+ Median :2014   Median : 800.0   Median :170.5  
+ Mean   :2014   Mean   : 799.0   Mean   :175.7  
+ 3rd Qu.:2015   3rd Qu.: 890.0   3rd Qu.:212.3  
+ Max.   :2016   Max.   :1180.0   Max.   :366.0  
+
+ 0  1 
+56 42 
+
+1.4 1.6 
+ 43  55 
+
+Call:
+lm(formula = price_k ~ year_c + km_k + automatic + engine16, 
+    data = train)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-320.48  -46.50   20.94   67.70  229.83 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 912.4413    45.2186  20.178  < 2e-16 ***
+year_c       53.5674     9.1001   5.886 1.11e-07 ***
+km_k         -1.1529     0.2373  -4.858 6.59e-06 ***
+automatic    96.7598    26.5447   3.645 0.000497 ***
+engine16     94.9100    26.2381   3.617 0.000545 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 113.1 on 73 degrees of freedom
+Multiple R-squared:  0.5425,	Adjusted R-squared:  0.5175 
+F-statistic: 21.64 on 4 and 73 DF,  p-value: 8.343e-12
+
+                MAE     RMSE          R2
+Regression 101.4941 130.6957  0.36520366
+Mean       128.4991 168.0804 -0.04989433
+       fit      lwr      upr
+1 931.1699 701.1975 1161.142
+Корреляции факторов:
+               year_c        km_k   automatic   engine16
+year_c     1.00000000 -0.03475675 -0.08510464 0.01683329
+km_k      -0.03475675  1.00000000  0.01753604 0.07756892
+automatic -0.08510464  0.01753604  1.00000000 0.17602694
+engine16   0.01683329  0.07756892  0.17602694 1.00000000
+Максимум Cook / число выше 4/n:
+[1] 0.1406079 7.0000000
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Europe/Moscow
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] maps_3.4.2.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.0

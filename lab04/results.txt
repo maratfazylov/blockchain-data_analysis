@@ -1,0 +1,63 @@
+Загружено / оставлено: 300 300 
+                 
+                  test train
+  Наука и техника   20    80
+  Спорт             20    80
+  Экономика         20    80
+Стоп-слов / признаков: 159 3244 
+         category                  time.1                  time.2
+1 Наука и техника 2026-12-15 23:10:14 UTC 2026-12-18 17:57:00 UTC
+2           Спорт 2026-12-15 11:01:00 UTC 2026-12-18 14:46:00 UTC
+3       Экономика 2026-12-17 03:54:00 UTC 2026-12-18 21:20:35 UTC
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+   38.0   100.8   118.0   149.8   143.5  2337.0 
+                 Прогноз
+Факт          Спорт Экономика Наука и техника
+  Спорт              20         0               0
+  Экономика           0        20               0
+  Наука и техника     1         1              18
+                       category precision recall        f1
+Спорт                     Спорт  0.952381    1.0 0.9756098
+Экономика             Экономика  0.952381    1.0 0.9756098
+Наука и техника Наука и техника  1.000000    0.9 0.9473684
+Accuracy / macro-F1 / baseline: 0.9666667 0.966196 0.3333333
+Пустых тестовых векторов: 0
+Покрытие токенов теста: 0.7988908
+Характерные основы:
+$Спорт
+     матч чемпионат      клуб    турнир 
+ 5.759778  5.232423  4.907001  4.887583 
+
+$Экономика
+    банк экономик    ставк   отпуск 
+4.455615 4.043370 4.022751 3.980191 
+
+$`Наука и техника`
+     учен     ракет компьютер    ракетн 
+ 4.846905  4.534033  4.138720  3.938049 
+
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C             
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Europe/Moscow
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] maps_3.4.2.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.0
